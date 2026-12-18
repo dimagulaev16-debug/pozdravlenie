@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yangi 2027-yil muborak! 🎄</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #041b13, #0b4930, #08251b);
+            color: white;
+            font-family: Georgia, serif;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            padding: 45px 15px 20px;
+        }
+
+        h1 {
+            color: #ffd700;
+            font-size: 45px;
+            text-shadow: 0 0 20px orange;
+        }
+
+        h2 {
+            color: #ffe6a3;
+        }
+
+        .tree {
+            font-size: 55px;
+        }
+
+        .photo {
+            margin: 30px auto;
+        }
+
+        .photo img {
+            width: 300px;
+            max-width: 85%;
+            height: 380px;
+            object-fit: cover;
+            border: 5px solid gold;
+            border-radius: 22px;
+            box-shadow: 0 0 30px #d6a900;
+            transition: 0.4s;
+        }
+
+        .photo img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px gold, 0 0 40px yellow, 0 0 60px orange;
+            border-color: yellow;
+        }
+
+        .photo-error {
+            display: none;
+            color: #ffe6a3;
+            font-size: 15px;
+            margin-top: 10px;
+        }
+
+        h1,
+        h2 {
+            transition: 0.4s;
+        }
+
+        h1:hover,
+        h2:hover {
+            color: #ffff66;
+            text-shadow: 0 0 10px yellow, 0 0 25px gold;
+        }
+
+        .letter {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 30px;
+            width: 90%;
+            background: #ffffff12;
+            border: 2px solid gold;
+            border-radius: 25px;
+            box-shadow: 0 0 25px #00000055;
+            transition: 0.4s;
+        }
+
+        .letter:hover {
+            border-color: yellow;
+            box-shadow: 0 0 20px gold, 0 0 40px #ffd700;
+            transform: translateY(-4px);
+        }
+
+        .letter p {
+            font-size: 19px;
+            line-height: 1.9;
+        }
+
+        footer {
+            padding: 30px;
+            color: gold;
+        }
+
+        .snow {
+            position: fixed;
+            top: -30px;
+            color: white;
+            pointer-events: none;
+            animation: fall linear infinite;
+            z-index: 10;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Yangi 2027-yil muborak!</h1>
+
+        <h2>Sen uchun maxsus tabrik</h2>
+
+        <p>Yangi yil hayotingga baxt va quvonch olib kelsin!</p>
+    </header>
+
+    <div class="photo">
+        <img
+            src="./photo1.jpg"
+            alt="Bizning suratimiz"
+            onerror="this.style.display='none'; document.getElementById('photoError').style.display='block';"
+        >
+        <p id="photoError" class="photo-error">
+            Rasm topilmadi: положите файл <b>photo1.jpg</b> рядом с <b>index.html</b> (или проверьте его расширение).
+        </p>
+    </div>
+
+    <div class="letter">
+        <h2>Дорогой наш учитель Abdulkhamid Nasriddinov!</h2>
+
+        <p>
+            Seni kirib kelayotgan 2027-yil bilan chin qalbimdan
+            tabriklayman! Ushbu ajoyib bayram hayotingga cheksiz
+            baxt, quvonch, omad va unutilmas lahzalarni olib kelsin.
+        </p>
+
+        <p>
+            Senga eng avvalo mustahkam sog‘liq, oilaviy tinchlik,
+            xotirjamlik va barcha ezgu orzularing amalga oshishini
+            tilayman. Har bir tonging yaxshi xabarlar bilan
+            boshlansin, har bir kuning quvonchga to‘lsin.
+        </p>
+
+        <p>
+            O‘tgan yildagi barcha qiyinchiliklar ortda qolsin.
+            Yangi yilda esa seni yangi imkoniyatlar, katta
+            yutuqlar va baxtli kunlar kutib tursin.
+            Hech qachon orzu qilishdan va o‘zingga ishonishdan
+            to‘xtama!
+        </p>
+
+        <p>
+            Atrofingda seni qadrlaydigan, hurmat qiladigan,
+            qo‘llab-quvvatlaydigan va doimo yoningda bo‘ladigan
+            samimiy insonlar ko‘p bo‘lsin. Xonadoningdan fayz,
+            baraka, mehr-oqibat va tinchlik arimasin.
+        </p>
+
+        <p>
+            Yangi yilning har bir oyi quvonchli voqealar,
+            yoqimli uchrashuvlar, unutilmas taassurotlar
+            va chiroyli xotiralarga boy bo‘lsin.
+        </p>
+
+        <p>
+            Hatto hech kimga aytmagan eng katta orzularing ham
+            amalga oshishini tilayman. 2027-yil hayotingdagi
+            eng omadli, eng baxtli va eng ajoyib yillardan
+            biri bo‘lsin!
+        </p>
+
+        <p>
+            Doimo yuzingdan tabassum arimasin, qalbingda
+            mehr va quvonch bo‘lsin. Har bir kuning uchun
+            shukr qilib, baxtli hayot kechir!
+        </p>
+
+        <h2>Yangi 2027-yil muborak bo‘lsin!</h2>
+    </div>
+
+    <footer>
+        <h2>Baxtli va omadli yil bo‘lsin!</h2>
+        <p>Eng ezgu tilaklar bilan</p>
+    </footer>
+
+    <script>
+        for (let i = 0; i < 50; i++) {
+            let snow = document.createElement("div");
+
+            snow.className = "snow";
+            snow.innerHTML = "❄";
+
+            snow.style.left = Math.random() * 100 + "%";
+            snow.style.fontSize = (10 + Math.random() * 20) + "px";
+            snow.style.animationDuration = (5 + Math.random() * 8) + "s";
+            snow.style.animationDelay = Math.random() * 8 + "s";
+
+            document.body.appendChild(snow);
+        }
+    </script>
+
+</body>
+
+</html>
